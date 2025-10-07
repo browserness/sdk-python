@@ -78,7 +78,7 @@ asyncio.run(main())
 
 ## Documentation
 
-For detailed documentation, please refer to the [API documentation](https://api.browserness.com/docs).
+For detailed documentation, please refer to the [API documentation](https://www.browserness.com/documentation).
 
 ## License
 
